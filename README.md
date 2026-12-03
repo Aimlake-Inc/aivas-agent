@@ -59,10 +59,10 @@ Stack direction: FastAPI or Django service boundary · PostgreSQL · Valkey · N
 
 | Area | Location |
 |---|---|
-| Chat, tools, approvals API | `Aimlake API/apps/assistant/` |
-| MCP registry + gateway | `Aimlake API/apps/assistant/mcp/` |
-| Client Space UI | `Aimlake Customer Backend/portal/` (`AivasAgentChat`, `/aivas-agent`) |
-| Catalogue / billing | `Aimlake API/apps/catalogue/` (`slug: aivas-agent`) |
+| Chat, tools, approvals API | `platform/api/apps/assistant/` |
+| MCP registry + gateway | `platform/api/apps/assistant/mcp/` |
+| Client Space UI | `business/customer-portal/portal/` (`AivasAgentChat`, `/aivas-agent`) |
+| Catalogue / billing | `platform/api/apps/catalogue/` (`slug: aivas-agent`) |
 
 ## License
 
