@@ -1,0 +1,27 @@
+# AIVAS Agent — local stack (extraction scaffold)
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: aimlake
+      POSTGRES_PASSWORD: aimlake
+      POSTGRES_DB: aivas_agent
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  valkey:
+    image: valkey/valkey:8
+    ports:
+      - "6379:6379"
+
+  # api:
+  #   build: ./apps/api
+  #   depends_on: [postgres, valkey]
+  # worker:
+  #   build: ./apps/worker
+  #   depends_on: [postgres, valkey]
+
+volumes:
+  pgdata:
